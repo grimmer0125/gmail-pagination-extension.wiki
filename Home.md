@@ -8,6 +8,7 @@ Todo list / issues:
 3. [issue] no way to do pagination in the latest multi-tab Gmail UI enabled. The only thing we can do is to detect this and make some alerts. 
 4. a delicate handle for converting a string to number (3,555 to 3555)
 5. add other labels support, besides `inbox` 
+6. icon 
 
 delay-update problem:
 solution: monitoring url for currentpage and monitoring start-last-total (by MutationObserver) for totalpages, decoupling these two. 
