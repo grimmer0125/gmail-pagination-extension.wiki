@@ -1,9 +1,13 @@
 Welcome to the gmail-inbox-pagination-extension wiki!
 
 Todo list / issues: 
-1. document.querySelector('.Dj'); -> document.querySelectorAll('.Dj'); may solve delay-update problem <- no, it only sovled multi-tab issue (different tabs will have its own data) but delay-update problem still exists.
+1. document.querySelector('.Dj'); -> document.querySelectorAll('.Dj'); may solve delay-update problem <- no, it only sovles multi-tab issue (different tabs will have its own data) but delay-update problem still exists.
 2. wait for ".dj" element exist, then put the UI next to that one, not the current top position.  
     1. https://stackoverflow.com/questions/5525071/how-to-wait-until-an-element-exists
     2. https://stackoverflow.com/questions/16149431/make-function-wait-until-element-exists/16149679 
 3. [issue] no way to do pagination in the latest multi-tab Gmail UI enabled. The only thing we can do is to detect this and make some alerts. 
-4. a delicate handle for converting a string to number (3,555 to 3555), 
+4. a delicate handle for converting a string to number (3,555 to 3555)
+5. add other labels support, besides `inbox` 
+
+delay-update problem:
+solution: monitoring url for currentpage and monitoring start-last-total (by MutationObserver) for totalpages, decoupling these two. 
