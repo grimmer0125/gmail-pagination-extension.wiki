@@ -10,6 +10,7 @@ Todo list / issues:
 5. add other labels support, besides `inbox` 
 6. ~~icon~~
 7. sometimes the span of "total" will hide when UI is too small, and we can get the total info. at this time since it is hard to tell this belong which label from the queried info.  
+8. [issue] in search mode, no way to know all pages right away.
 
 delay-update problem:
 solution: monitoring url for currentpage and monitoring start-last-total (by MutationObserver) for totalpages, decoupling these two. 
