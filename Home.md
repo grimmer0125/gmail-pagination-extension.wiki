@@ -13,6 +13,7 @@ Todo list / issues:
 8. [issue] in search mode, no way to know all pages right away.
 9. load material-font, https://material-ui.com/style/typography/
 10.[advanced-search] handle this case, e.g. https://mail.google.com/mail/u/0/#advanced-search/
+11. support HTML Gmail mode
 
 delay-update problem:
 solution: monitoring url for currentpage and monitoring start-last-total (by MutationObserver) for totalpages, decoupling these two. 
