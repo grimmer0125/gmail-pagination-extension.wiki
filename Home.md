@@ -14,7 +14,7 @@ Todo list / issues:
 9. load material-font, https://material-ui.com/style/typography/
 10.[advanced-search] handle this case, e.g. https://mail.google.com/mail/u/0/#advanced-search/
 11. test HTML Gmail mode
-12. test sublabel
+12. ~test sublabel~
 13. add tooltip
 
 delay-update problem:
