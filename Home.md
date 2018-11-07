@@ -16,6 +16,7 @@ Todo list / issues:
 11. test HTML Gmail mode
 12. ~test sublabel~
 13. add tooltip
+14. sometimes the magnifier will make gmail's html (1/25) disappear and the slider will not show correctly (no fetched info.)
 
 delay-update problem:
 solution: monitoring url for currentpage and monitoring start-last-total (by MutationObserver) for totalpages, decoupling these two. 
