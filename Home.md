@@ -1,4 +1,4 @@
-Welcome to the gmail-inbox-pagination-extension wiki!
+Welcome to the Gmail pagination extension wiki!
 
 ## Introduction on Chrome extension web store
 
@@ -13,17 +13,14 @@ New Gmail default UI (Categories on tabs) does not support pagination. Please un
 Limitation: 
 1. When people do search in Gmail, it is not possible to know how many conversations/emails at the beginning, the workaround way is you still can use slider and input field to try to navigate and find out the final page. 
 
-2. This extension is try to get the shown "1-50 of 80" text in Gmail. But sometimes this text will not show (e.g. too small window size or using page zoom other than 100%), and the pagination will fail. Please correct the corresponding UI behavior to recover this.
+2. This extension is trying to get the shown "1-50 of 80" text in Gmail. But sometimes this text will not show (e.g. too small window size or using page zoom other than 100%), and the pagination will fail. Please correct the corresponding UI behavior to recover this.
 
 ## Todo list / issues:
 - [refactor] use react internal state instead of using `this.xx` 
+- hide/show button in the shown extension UI. 
 - add tooltip
-- sometimes the page zoom (e.g. 120%) will make gmail's html (1/25) disappear and the slider will not show correctly (no fetched info.)
-- sometimes the span of "total" will hide when UI is too small, and we can get the total info. at this time since it is hard to tell this belong which label from the queried info.  
-- [issue] in search mode, no way to know all pages at the beginning. The workaround way is you still can use slider and input field to try to navigate and find out the final page.
 - load material-font, https://material-ui.com/style/typography/
 - a delicate handle for converting a string to number (3,555 to 3555)
-- [issue] no way to do pagination in the latest multi-tab Gmail UI enabled. ~[done]The only thing we can do is to detect this and make some alerts.~ 
 
 ### Solved/Done:
 - ~document.querySelector('.Dj'); -> document.querySelectorAll('.Dj'); may solve delay-update problem <- no, it only sovles multi-tab issue (different tabs will have its own data) but delay-update problem still exists.~
