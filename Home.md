@@ -15,6 +15,8 @@ Limitation:
 
 2. This extension is trying to get the shown "1-50 of 80" text in Gmail. But sometimes this text will not show (e.g. too small window size or using page zoom other than 100%), and the pagination will fail. Please correct the corresponding UI behavior to recover this.
 
+3. Not support "Basic HTML Gmail version".  
+
 ## Todo list / issues:
 - [refactor] use react internal state instead of using `this.xx` 
 - hide/show button in the shown extension UI. 
