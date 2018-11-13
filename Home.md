@@ -22,7 +22,7 @@ Limitation:
 - hide/show button in the shown extension UI. 
 - add tooltip
 - load material-font, https://material-ui.com/style/typography/
-- a delicate handle for converting a string to number (3,555 to 3555)
+- ~a delicate handle for converting a string to a number (3,555 to 3555) for different languages~ Only Hindi and Korean are not supported in the popular languages. 
 
 ### Solved/Done:
 - ~document.querySelector('.Dj'); -> document.querySelectorAll('.Dj'); may solve delay-update problem <- no, it only sovles multi-tab issue (different tabs will have its own data) but delay-update problem still exists.~
